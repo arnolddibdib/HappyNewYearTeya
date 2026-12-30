@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Happy New Year</title>
+  <meta name="claude:search" content="A New Year greeting in a cozy pixel-art style. A loading animation ends in a wooden Continue sign, then an iris transition opens a celebrating pixel character with pixel fireworks and messages that fade in as you scroll.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND MUSIC: add your song to this folder and name it music.mp3 -->
+  <audio id="music" src="music.mp3" loop preload="auto"></audio>
+
+  <!-- 1. Loading screen -->
+  <main id="stage">
+    <video id="intro" src="intro.mp4" muted playsinline autoplay preload="auto"></video>
+    <video id="loop" src="loop.mp4" muted playsinline loop preload="auto"></video>
+    <button id="continue" aria-label="Continue" hidden>
+      <canvas id="sign" width="96" height="44"></canvas>
+    </button>
+  </main>
+
+  <!-- Background effects -->
+  <canvas id="stars" class="effect"></canvas>
+  <canvas id="fireworks" class="effect" hidden></canvas>
+
+  <!-- 2. Greeting and messages -->
+  <div id="pages" hidden>
+    <section>
+      <div class="box">
+        <h1>HAPPY NEW YEAR</h1>
+        <img src="girl.webp" alt="Pixel girl celebrating">
+      </div>
+    </section>
+
+    <!-- EDIT YOUR TEXT: each section is one scroll. The box resizes to fit. -->
+    <section><div class="box panel"><p>Hii, Teya! Happy New Year!</p></div></section>
+    <section><div class="box panel"><p>
+      First of all, I want to say I'm sorry na hindi kita binati both Christmas and New Year. Promise gustong-gusto kitang batiin, pero at the same time sobrang hesitant ko. For sure dami kasi nabati sayo eh, and nahihiya ako ganto sinend ko diba AHAHAHAHAA. I just want you to know na binati kita, di ko lang sinend sayo, sinend ko lang sakin
+    </p></div></section>
+    <section><div class="box panel"><p>
+      Pero yung totoong reason (siguro) kung bakit hindi kita binati ay dahil tingin ko i-ignore mo. I mean let's be real here, Teya, ever since that day (yung nabasa mo sa IG), ewan ko lang pero parang may nagbago kasi eh. Pero before pa yun, feel ko na tuwing naguusap tayo, laging bitin, yung parang gusto ko makipag conversation sayo, pero di ka nagrereply. SInasabi mo naman yun na pag di ka interested sa usap, sa topic, sin-seen mo lang or hindi mo alam paano mag-respond kaya seen nalang, and no matter how hard I tried, tingin ko in general di ka interested parang ganun, kaya sa tuwing gusto ko magchat ng bago, tingin ko di ka interested, pero I know hindi yun ang reason, pero ganun lang talaga iniisip ko. Kaya tinry ko kung magc-chat ka sa christmas, or even new year siguro, pero mukhang hindi, kaya di ko sinend. Di ko nga rin alam kung ise-send ko 'to eh, baka ma-topic natin 'to o ano or baka tanungin mo na bakit hindi kita binati.
+    </p></div></section>
+    <section><div class="box panel"><p>
+      Ayun, kaya 'di kita binati, sorrrryyy. Hindi sa kinalimutan kitang batiin, di ko lang talaga ni-message or sinend 'to. Actually if ever ikaw sana unang binati ko eh, unang ginawa ko kasi ay i-send 'to sa sarili ko.
+    </p></div></section>
+    <section>
+      <div class="box panel">
+        <p>
+        Merry New Year and a Happy Christmasss, Teyaaa. I hope 2027 will be your year, and more years to come. I hope that 2027 will be gentle on you, kahit mapa acads or buhay buhay yan, sana masaya ka. Kahit sa mga araw na tingin mo di mo na kaya, I know na malalagpasan mo yan. I'll always be rooting for you kahit na hindi tayo naguusap. hihi - Arnold 💜 
+
+        (p.s. sorry sa pag stalk, need ko reference sa character 😭)
+         
+        </p>
+        <button id="replay">Play again</button>
+      </div>
+    </section>
+  </div>
+
+  <div id="hint" hidden>Scroll down <span>→</span></div>
+  <canvas id="wipe" hidden></canvas>
+  <button id="mute">Mute music</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
